@@ -1,0 +1,299 @@
+        
+📄 HTML SURVEY FORM CODE
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Customer Satisfaction Survey</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            padding: 20px;
+        }
+
+        .survey-container {
+            max-width: 600px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        }
+
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        .options {
+            margin-top: 5px;
+        }
+
+        .options label {
+            font-weight: normal;
+            display: block;
+        }
+
+        button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 12px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="survey-container">
+    <h1>Customer Survey</h1>
+    <p>We value your feedback</p>
+
+    <form action="#" method="post">
+
+        <!-- Name -->
+        <label for="name">Full Name *</label>
+        <input type="text" id="name" name="name" required>
+
+        <!-- Email -->
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" name="email" required>
+
+        <!-- Rating -->
+        <label>How satisfied are you with our service? *
+
+</label>
+        <div class="options">
+            <label><input type="radio" name="rating" value="Excellent" required>
+Excellent</label>
+            <label><input type="radio" name="rating" value="Good"> Good</label>
+            <label><input type="radio" name="rating" value="Average">
+Average</label>
+            <label><input type="radio" name="rating" value="Poor"> Poor</label>
+        </div>
+
+        <!-- Services -->
+        <label>Which services did you use? (Select all that apply)</label>
+        <div class="options">
+            <label><input type="checkbox" name="services[]" value="Support">
+Customer Support</label>
+            <label><input type="checkbox" name="services[]" value="Website">
+Website</label>
+            <label><input type="checkbox" name="services[]" value="Mobile App">
+Mobile App</label>
+            <label><input type="checkbox" name="services[]" value="Billing">
+Billing</label>
+        </div>
+
+
+
+<!-- Recommendation -->
+        <label for="recommend">Would you recommend us?</label>
+        <select id="recommend" name="recommend">
+            <option value="">Select an option</option>
+            <option value="Yes">Yes</option>
+            <option value="Maybe">Maybe</option>
+            <option value="No">No</option>
+        </select>
+
+        <!-- Comments -->
+        <label for="comments">Additional Comments</label>
+        <textarea id="comments" name="comments" rows="4"></textarea>
+
+        <!-- Submit -->
+        <button type="submit">Submit Survey</button>
+
+    </form>
+</div>
+
+  <!-- Recommendation -->
+        <label for="recommend">Would you recommend us?</label>
+        <select id="recommend" name="recommend">
+            <option value="">Select an option</option>
+            <option value="Yes">Yes</option>
+            <option value="Maybe">Maybe</option>
+            <option value="No">No</option>
+        </select>
+
+        <!-- Comments -->
+        <label for="comments">Additional Comments</label>
+        <textarea id="comments" name="comments" rows="4"></textarea>
+
+        <!-- Submit -->
+        <button type="submit">Submit Survey</button>
+
+    </form>
+</div>
+ <!-- Recommendation -->
+        <label for="recommend">Would you recommend us?</label>
+        <select id="recommend" name="recommend">
+            <option value="">Select an option</option>
+            <option value="Yes">Yes</option>
+            <option value="Maybe">Maybe</option>
+            <option value="No">No</option>
+        </select>
+
+        <!-- Comments -->
+        <label for="comments">Additional Comments</label>
+        <textarea id="comments" name="comments" rows="4"></textarea>
+
+
+<!-- Submit -->
+        <button type="submit">Submit Survey</button>
+
+    </form>
+</div>
+
+</body>
+</html>
+
+head>
+  <meta charset="UTF-8" />
+  <title>Insights Hub – Feedback Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <h1>Customer Feedback</h1>
+
+  <form id="feedback-form">
+    <label for="overall_satisfaction">Overall satisfaction (1–10):</label>
+    <select id="overall_satisfaction" name="overall_satisfaction" required>
+      <option value="">Select…</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+      <option value="9">9</option>
+      <option value="10">10</option>
+    </select>
+    
+    <label for="speed_satisfaction">Speed of service/support (1–10):</label>
+    <select id="speed_satisfaction" name="speed_satisfaction" required>
+      <option value="">Select…</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+      <option value="9">9</option>
+      <option value="10">10</option>
+    </select>
+    
+    <label for="recommend_likelihood">Likelihood to recommend (1–10):</label>
+    <select id="recommend_likelihood" name="recommend_likelihood" required>
+      <option value="">Select…</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+      <option value="9">9</option>
+      <option value="10">10</option>
+    </select>
+    
+    <label for="improve_one_thing">One thing we could do better:</label>
+    <textarea id="improve_one_thing" name="improve_one_thing" rows="3" required
+      placeholder="What should we improve?"></textarea>
+
+    <label for="keep_doing_one_thing">One thing you want us to keep doing:</label>
+    <textarea id="keep_doing_one_thing" name="keep_doing_one_thing" rows="3" required
+      placeholder="What should we keep doing?"></textarea>
+
+    <label for="topic">Topic (optional):</label>
+    <input type="text" id="topic" name="topic" placeholder="e.g., delivery, checkout, support" />
+
+    <button type="submit">Submit Feedback</button>
+  </form>
+
+  <script>
+    const form = document.getElementById("feedback-form");
+    const API_URL = "https://vexh39kin7.execute-api.us-east-2.amazonaws.com/demo/feedback";
+    
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+
+      const payload = {
+        survey_version: "short_v1",
+        ratings: {
+          overall_satisfaction: parseInt(form.overall_satisfaction.value, 10),
+          speed_satisfaction: parseInt(form.speed_satisfaction.value, 10),
+          recommend_likelihood: parseInt(form.recommend_likelihood.value, 10),
+        },
+        open_text: {
+          improve_one_thing: form.improve_one_thing.value,
+          keep_doing_one_thing: form.keep_doing_one_thing.value,
+        },
+        topic: form.topic.value || null,
+        metadata: {
+          userAgent: navigator.userAgent,
+          locale: navigator.language,
+        },
+      };
+
+try {
+        const response = await fetch(API_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+
+        const data = await response.json().catch(() => ({}));
+
+        if (!response.ok) {
+          console.error("API error:", data);
+          alert("Submission failed. Check console.");
+          return;
+        }
+
+        alert(data.message || "Feedback submitted successfully!");
+        form.reset();
+      } catch (err) {
+        console.error("Network error:", err);
+        alert("Network error. Check console.");
+      }
+    });
+  </script>
+
+</body>
+
+
+
+
+        
+
